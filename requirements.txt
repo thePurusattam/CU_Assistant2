@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+google-generativeai
+sentence-transformers
+faiss-cpu
+PyMuPDF
+Pillow
+torch
+torchvision
